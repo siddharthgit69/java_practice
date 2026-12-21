@@ -1,15 +1,23 @@
 interface animal{
     void sound();
 }
-
 class dog implements animal{
     public void sound(){
-        System.out.println("Dog makes sound");
+        System.out.print("Dog Barks\n");
+    }
+}
+class cat implements animal{
+    public void sound(){
+        System.out.print("Cat Meows");
     }
 }
 class test{
     public static void main(String args[]){
-        dog d = new dog();
-        d.sound();
+        animal a;
+        a = new dog();
+        a.sound();
+
+        a = new cat();
+        a.sound();
     }
 }
