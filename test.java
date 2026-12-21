@@ -1,25 +1,15 @@
-class A {
-    A() {
-        System.out.println("A constructor");
-    }
+interface animal{
+    void sound();
 }
 
-class B extends A {
-    B() {
-        super();
-        System.out.println("B constructor");
+class dog implements animal{
+    public void sound(){
+        System.out.println("Dog makes sound");
     }
 }
-
-class C extends B {
-    C() {
-        super();
-        System.out.println("C constructor");
-    }
-}
-
-class test {
-    public static void main(String[] args) {
-        C obj = new C();
+class test{
+    public static void main(String args[]){
+        dog d = new dog();
+        d.sound();
     }
 }
