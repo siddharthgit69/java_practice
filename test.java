@@ -1,19 +1,25 @@
-abstract class dog{
-    abstract void sound();
-    void eat(){
-        System.out.print(" Dog Eats");
+class A {
+    A() {
+        System.out.println("A constructor");
     }
 }
 
-class sound extends dog{
-    void sound(){
-        System.out.print("Dog Barks\n");   
+class B extends A {
+    B() {
+        super();
+        System.out.println("B constructor");
     }
 }
-public class test{
-    public static void main(String args[]){
-        sound s = new sound();
-        s.sound();;
-        s.eat();
+
+class C extends B {
+    C() {
+        super();
+        System.out.println("C constructor");
+    }
+}
+
+class test {
+    public static void main(String[] args) {
+        C obj = new C();
     }
 }
