@@ -1,14 +1,19 @@
-import java.util.Scanner;
+abstract class dog{
+    abstract void sound();
+    void eat(){
+        System.out.print(" Dog Eats");
+    }
+}
 
-class test{
+class sound extends dog{
+    void sound(){
+        System.out.print("Dog Barks\n");   
+    }
+}
+public class test{
     public static void main(String args[]){
-        Scanner sc = new Scanner(System.in);
-        System.out.print("Enter Number To Print Multiplication Table: ");
-        int n = sc.nextInt();
-
-        for( int i = 1 ; i <= 105 ; i++){
-            System.out.println(n+" x "+i+" = "+n*i);
-        }
-        sc.close();
+        sound s = new sound();
+        s.sound();;
+        s.eat();
     }
 }
