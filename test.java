@@ -1,14 +1,16 @@
-import java.io.*;
+class A extends Thread{
+    public void run(){
+        for(int i = 0 ;  i < 11 ; i++){
+            System.out.print(i+" ");
+        }
+    }
+}
 public class test{
-    public static void main(String args[])throws IOException{
-        BufferedReader  br = new BufferedReader(
-            new InputStreamReader(System.in)
-        );
-    
-    System.out.print("Enter Your Name: ");
-    String name = br.readLine();
-    System.out.print("Your Name = "+name);
-}
+    public static void main(String args[]){
+        A t1 = new A();
+        A t2 = new A();
 
+        t1.start();
+        t2.start();
+    }
 }
-
